@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayo Belajar Bahasa Inggris!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>Ayo Belajar Bahasa Inggris! 🦁🍎</h1>
+        <p id="main-instruction">Pilih kategori untuk mulai bermain:</p>
+
+        <div class="category-buttons">
+            <button onclick="showCategory('animals')">
+                <span class="icon">🐾</span> Hewan
+            </button>
+            <button onclick="showCategory('fruits')">
+                <span class="icon">🍓</span> Buah-buahan
+            </button>
+        </div>
+
+        <div id="game-area" class="hidden">
+            <button id="back-button" onclick="goBack()">⬅️ Kembali</button>
+            
+            <div id="drop-zone" class="drop-zone">
+                <img id="game-image" src="" alt="Gambar Kuis">
+                <p id="drop-zone-text">Letakkan jawaban di sini</p>
+            </div>
+
+            <div id="options-container" class="options-container">
+                </div>
+            <p id="feedback"></p>
+        </div>
+    </div>
+
+    <audio id="correct-sound" src="ssstik.io_1761212531333.mp3"></audio>
+    <audio id="wrong-sound" src="wrong.mp3"></audio>
+    <audio id="background-music" src="v4.www-y2mate.blog - Backsound ceria untuk video pembelajaran Instrumen Musik Ceria (320 KBps) (1).mp3" loop></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

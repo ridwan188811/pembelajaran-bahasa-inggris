@@ -1,0 +1,147 @@
+/* ... (SEMUA KODE CSS DARI VERSI SEBELUMNYA TETAP SAMA) ... */
+body {
+    font-family: 'Fredoka One', cursive;
+    background: linear-gradient(to bottom, #87CEEB, #FFD700);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #4a4a4a;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    width: 95%;
+    max-width: 550px;
+    border: 5px solid #fff;
+    position: relative; /* Diperlukan untuk posisi tombol kembali */
+}
+
+h1 {
+    color: #e67e22;
+    font-size: 2.5em;
+    text-shadow: 2px 2px #f1c40f;
+}
+
+.category-buttons button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 20px 40px;
+    margin: 10px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 22px;
+    font-family: 'Fredoka One', cursive;
+    transition: transform 0.2s;
+    border-bottom: 5px solid #2980b9;
+}
+
+.category-buttons button:hover {
+    transform: translateY(-5px);
+}
+
+/* Gaya untuk Tombol Kembali */
+#back-button {
+    position: absolute; /* Posisi absolut terhadap .container */
+    top: 20px;
+    left: 20px;
+    background-color: #f39c12;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 15px;
+    font-size: 16px;
+    font-family: 'Fredoka One', cursive;
+    cursor: pointer;
+    border-bottom: 3px solid #e67e22;
+}
+
+#back-button:hover {
+    background-color: #e67e22;
+}
+
+
+/* Area Permainan Drag and Drop */
+#drop-zone {
+    border: 4px dashed #9b59b6;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px auto;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+#game-image {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    border-radius: 15px;
+}
+
+#drop-zone p {
+    font-size: 1.2em;
+    color: #7f8c8d;
+    margin-top: 10px;
+}
+
+#drop-zone.drag-over {
+    background-color: #e8dff5;
+    border-color: #8e44ad;
+}
+
+#drop-zone.correct {
+    border-color: #2ecc71;
+    background-color: #e8f8ef;
+}
+#drop-zone.wrong {
+    border-color: #e74c3c;
+    background-color: #fbebeb;
+}
+
+
+/* Pilihan Jawaban yang bisa diseret */
+.options-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.draggable-option {
+    background-color: #3498db;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 15px;
+    font-size: 20px;
+    cursor: grab;
+    border-bottom: 4px solid #2980b9;
+    user-select: none;
+    transition: transform 0.2s;
+}
+.draggable-option:hover {
+    transform: scale(1.1);
+}
+
+.draggable-option.dragging {
+    opacity: 0.5;
+    cursor: grabbing;
+}
+
+#feedback {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 15px;
+    height: 30px;
+}
+
+.hidden {
+    display: none;
+}
